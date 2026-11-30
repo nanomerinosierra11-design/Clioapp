@@ -1,10 +1,10 @@
 // ClioGuide: guarda la página para abrirla como app y sin conexión.
-const CACHE = "clioguide-v2";
+const CACHE = "clioguide-v3";
 const BASE = [
   "./", "index.html", "manifest.webmanifest",
   "lib/d3.min.js", "lib/topojson-client.min.js", "lib/mundo.js", "lib/fuentes.css",
   "datos/personajes.js", "datos/fichas_extensas.js",
-  "clio_icono_192.png", "clio_icono_512.png"
+  "libro_icono_64.png", "libro_icono_180.png", "libro_icono_192.png", "libro_icono_512.png"
 ];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASE)).then(() => self.skipWaiting()));

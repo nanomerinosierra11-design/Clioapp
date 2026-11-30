@@ -7,3 +7,4 @@ catalogo-*/Miniaturas/
 .DS_Store
 *.zip
 !clio_icono_*.png
+!libro_icono_*.png
