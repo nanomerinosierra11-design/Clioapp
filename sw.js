@@ -1,8 +1,8 @@
 // ClioGuide: guarda la página para abrirla como app y sin conexión.
-const CACHE = "clioguide-v6";
+const CACHE = "clioguide-v7";
 const BASE = [
   "./", "index.html", "manifest.webmanifest",
-  "lib/d3.min.js", "lib/topojson-client.min.js", "lib/mundo.js", "lib/fuentes.css",
+  "lib/d3.min.js", "lib/topojson-client.min.js", "lib/mundo.js", "lib/tech.css",
   "datos/personajes.js", "datos/fichas_extensas.js",
   "libro_icono_64.png", "libro_icono_180.png", "libro_icono_192.png", "libro_icono_512.png"
 ];
