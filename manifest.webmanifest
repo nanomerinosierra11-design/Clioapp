@@ -1,0 +1,17 @@
+{
+  "name": "ClioGuide · Historia Universal",
+  "short_name": "ClioGuide",
+  "description": "Guía de personajes de la historia universal con línea del tiempo y atlas.",
+  "lang": "es",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#efe0bd",
+  "theme_color": "#efe0bd",
+  "icons": [
+    {"src": "clio_icono_192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "clio_icono_512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "clio_icono_maskable_512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
