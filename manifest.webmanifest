@@ -3,7 +3,7 @@
   "short_name": "ClioGuide",
   "description": "Guía de personajes de la historia universal con línea del tiempo y atlas.",
   "lang": "es",
-  "id": "./",
+  "id": "/Clioapp/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
